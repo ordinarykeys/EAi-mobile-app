@@ -1,6 +1,8 @@
 # EAiCoding Android App
 
-<h3 align="center">开源不易，觉得项目有帮助的话，记得点个 Star。</h3>
+<p align="center">
+  <img src="./assets/star-note.svg" width="100%" alt="开源不易，觉得项目有帮助的话，记得点个 Star。" />
+</p>
 
 EAiCoding Android App 是桌面端 EAiCoding 的手机 companion app。它不单独提供 AI 能力，也不连接外网服务器，而是通过扫码连接同一局域网内的 EAiCoding 桌面端，让用户可以在手机上继续对话、查看易语言代码和处理过程。
 
