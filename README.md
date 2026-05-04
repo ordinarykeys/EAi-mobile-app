@@ -261,6 +261,10 @@ http://192.168.x.x:端口/mobile?token=...
 - 不提交签名证书和 keystore 密码。
 - 如果发布 APK，提供 APK SHA256 和构建方式说明。
 
+## 社区链接
+
+本项目参与开源交流与推广，认可并感谢 [LINUX DO](https://linux.do/) 社区提供的开发者交流环境。
+
 ## 开源协议
 
 请以仓库根目录的 `LICENSE` 为准。当前主仓库非 enterprise 目录内容使用 MIT License。
